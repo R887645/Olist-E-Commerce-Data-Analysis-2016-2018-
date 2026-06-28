@@ -444,3 +444,4 @@ Data Analyst · Business Intelligence Professional · Power Platform Enthusiast
 ---
 
 *This project was completed as part of the TDI Python Data Analysis Capstone Programme.*
+**[Access the Notebook Here](https://github.com/R887645/Olist-E-Commerce-Data-Analysis-2016-2018-/blob/main/TDI%20Python%20Data%20Analysis%20Capstone%20Project.ipynb)**
