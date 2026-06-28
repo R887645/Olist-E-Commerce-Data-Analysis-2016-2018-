@@ -9,6 +9,11 @@ This project presents a comprehensive end-to-end data analysis of the **Olist Br
 
 > Olist is a Brazilian marketplace aggregator that connects small businesses to customers across Brazil — similar to a mini-Amazon.
 
+![My Image](https://github.com/R887645/Olist-E-Commerce-Data-Analysis-2016-2018-/blob/main/dashboard_page1_sales_revenue.png?raw=true)
+
+
+![My Image](https://github.com/R887645/Olist-E-Commerce-Data-Analysis-2016-2018-/blob/main/dashboard_page1_sales_revenue.png?raw=true)
+
 The project demonstrates the full data analytics pipeline — from loading and cleaning 8 interrelated CSV files through to interactive dashboards and a business-ready presentation.
 
 ---
